@@ -15,8 +15,9 @@ def multiply(self, a, b):
 return a * b
 
 def divide(self, a, b):
-
-return a / b
+        if b == 0:
+            raise ValueError("Cannot divide by zero.")
+        return a / b
 
 # TODO: Implement the following function to calculate the square root of a number.
 
@@ -45,3 +46,6 @@ print(f"{num1} / {num2} = {calculator.divide(num1, num2)}")
 num3 = 25
 
 print(f"The square root of {num3} = {calculator.square_root(num3)}")
+    if b == 0:
+        raise ValueError("Cannot divide by zero.")
+    return a / b
